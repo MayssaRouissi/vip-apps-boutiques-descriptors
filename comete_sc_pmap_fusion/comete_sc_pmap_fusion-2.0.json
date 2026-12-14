@@ -31,11 +31,5 @@
     "path-template": "[PMAP_ARCHIVE]_output.tgz",
     "path-template-stripped-extensions": [".zip"],
     "value-key": "[OUTPUT_FILE]"
-  }],
-  "custom": {
-    "sources": [
-      "https://gitlab.inria.fr/ms-pipelines/scientific_code/spinal_cord/inference/sc_pmap_fusion"
-    ],
-    "method-summary": "Method developed by A. Masson and C. Meuree. Original algorithmic details are not documented."
-  }
+  }]
 }

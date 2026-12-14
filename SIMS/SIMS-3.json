@@ -7,7 +7,7 @@
   "schema-version": "0.5",
   "container-image": {
     "type": "singularity",
-    "image": "sims:3.1"
+    "image": "registry.gitlab.inria.fr/shanoir-pipelines/shanoir_pipelines_public/sims:3.1"
   },
   "inputs": [
     {
